@@ -1,0 +1,4 @@
+#!/bin/bash
+# get-quote launcher — stdlib only, no venv needed
+
+exec python3 "$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )/main.py" "$@"
